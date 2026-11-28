@@ -11,6 +11,9 @@ terragrunt/                    root.hcl, _envcommon/, nonprod/ (observe), prod/ 
 
 ## How it works
 
+The full design is in [docs/architecture.md](docs/architecture.md), with a diagram and the
+decisions made so far.
+
 ```
 Step Functions "<name>-chaos-runner"   input: {"experiment": "<key>", "dry_run": false}
 
